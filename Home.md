@@ -1,5 +1,5 @@
 ##Troubleshooting
-After installing drivers and connecting with MogaSerial, you can verify that it's working by checking the joystick control panel in Windows.  The easiest way to bring this up is to press `win R` and type `joy.cpl`.  With vJoy, the controller is called "vJoy Device" and with SCP the controller is "Controller (XBOX 360 For Windows)".  Click properties for the relevant entry and you should be able to see the controller inputs reflected onscreen.
+After installing drivers and connecting with MogaSerial, you can verify that it's working by checking the joystick control panel in Windows.  The easiest way to bring this up is to press `Win-R` and type `joy.cpl`.  With vJoy, the controller is called "vJoy Device" and with SCP the controller is "Controller (XBOX 360 For Windows)".  Click properties for the relevant entry and you should be able to see the controller inputs reflected onscreen.
 
 If something is missing in vJoy, make sure you've configured it properly inside the vJoyConfig program.  It should look something like [this picture](http://i.stack.imgur.com/mZjfW.png).
 
