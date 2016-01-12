@@ -9,6 +9,8 @@ I'm afraid I can't provide game support.  Most likely I won't own what you're pl
 
 
 ####Bluetooth issues
+Winsock error 10108 means one of two things.  Either no Bluetooth device was found, or MogaSerial couldn't talk to the Bluetooth driver installed on your computer.  
+
 Windows 7 might have some issue with Bluetooth 4.0 adapters and third-party drivers.  MogaSerial uses the Windows Bluetooth API, which requires that a Microsoft-supported Bluetooth driver be installed.  If you see "Microsoft Bluetooth Enumerator" in the system Device Manager, you should be okay.  If not, try installing a Microsoft-generic driver for your adapter.
 
 
