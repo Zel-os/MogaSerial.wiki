@@ -8,6 +8,12 @@ If you're using x360ce, be sure to triple-check the configuration settings withi
 I'm afraid I can't provide game support.  Most likely I won't own what you're playing.
 
 
+##Input Lag
+This seems to manifest in several different ways, many of which I don't have control over.  
+If you enable debug output, there is a new message now.  "Input queue: #" will show how many controller inputs have yet to be processed by MogaSerial.  This number should never be above 0.. if it is, then MogaSerial isn't getting enough CPU time to process each message from the controller as it comes in.  
+If the number ***is*** 0 and you're still experiencing lag, it likely is coming from somewhere else.  Bluetooth radio drivers are notorious for being buggy, and it's possible that controller messages are being delayed before MogaSerial can get them.  If other Bluetooth devices are being used at the same time, it's possible the radio can't keep up with all the data being transmitted back and forth.  Or there could be radio interference causing problems with the signal.  Narrowing down the exact cause can unfortunately be very difficult.
+
+
 ####Bluetooth issues
 Winsock error 10108 means one of two things.  Either no Bluetooth device was found, or MogaSerial couldn't talk to the Bluetooth driver installed on your computer.  
 
